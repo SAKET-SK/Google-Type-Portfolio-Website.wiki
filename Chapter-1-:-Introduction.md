@@ -49,10 +49,13 @@ Gfolio/ # Root folder
 Home Page:
 ![image](https://github.com/user-attachments/assets/add592b8-a1dc-4dd4-93b4-8e12de2a070b)
 
-Custom Configured Search Bar:
 ![image](https://github.com/user-attachments/assets/8b0e49d1-64dc-4194-8fbc-ca7efacaa8a3)
 
 Search Results (I have clicked on "Everything About You". You may also scroll down for more results):
 ![image](https://github.com/user-attachments/assets/3d99349f-76f1-48cb-b94c-f3d0c7dde485)
 
 
+
+***
+
+I will be updating more images. Let me know if you have any enhancement suggestions.
